@@ -15,7 +15,7 @@ import java.sql.SQLException;
 public class DBConnection {
     private static final String URL = "jdbc:mysql://localhost:3306/smartfooddb";
     private static final String USER = "root";
-    private static final String PASSWORD = "evie_kare2006#";
+    private static final String PASSWORD = "";
 
     private static Connection conn;
 
@@ -27,12 +27,12 @@ public class DBConnection {
         if (conn == null || conn.isClosed()) {  // Reopen if closed
             Class.forName("com.mysql.cj.jdbc.Driver");
             conn = DriverManager.getConnection(URL, USER, PASSWORD);
-            System.out.println("✅ Database Connection Successful!");
+            System.out.println("Database Connection Successful!");
         }
     } catch (ClassNotFoundException e) {
-        System.out.println("❌ JDBC Driver not found: " + e.getMessage());
+        System.out.println("JDBC Driver not found: " + e.getMessage());
     } catch (SQLException e) {
-        System.out.println("❌ Database Connection Failed: " + e.getMessage());
+        System.out.println("Database Connection Failed: " + e.getMessage());
     }
     return conn;
     }
@@ -42,9 +42,9 @@ public class DBConnection {
             try {
                 conn.close();
                 conn = null; // Reset connection after closing
-                System.out.println("🔌 Database Connection Closed.");
+                System.out.println("Database Connection Closed.");
             } catch (SQLException e) {
-                System.err.println("❌ Failed to close connection: " + e.getMessage());
+                System.err.println("Failed to close connection: " + e.getMessage());
             }
         }
     }
