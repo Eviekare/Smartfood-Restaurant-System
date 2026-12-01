@@ -13,9 +13,9 @@ public class TestDBConnection {
   public static void main(String[] args) {
         Connection conn = DBConnection.getConnection();
         if (conn != null) {
-            System.out.println("✅ Connection to the database is successful!");
+            System.out.println("Connection to the database is successful!");
         } else {
-            System.out.println("❌ Connection failed. Check database credentials.");
+            System.out.println("Connection failed. Check database credentials.");
         }
     }   
 }
