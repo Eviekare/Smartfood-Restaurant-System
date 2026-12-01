@@ -29,7 +29,7 @@ public class FeedbackDAO {
             return rowsInserted > 0;
 
         } catch (SQLException e) {
-            System.err.println("❌ Error inserting feedback: " + e.getMessage());
+            System.err.println("Error inserting feedback: " + e.getMessage());
             return false;
         }
     }
@@ -55,7 +55,7 @@ public class FeedbackDAO {
                 feedbackList.add(feedback);
             }
         } catch (SQLException e) {
-            System.err.println("❌ Error fetching feedback: " + e.getMessage());
+            System.err.println("Error fetching feedback: " + e.getMessage());
         }
         return feedbackList;
     }
@@ -80,7 +80,7 @@ public class FeedbackDAO {
                 }
             }
         } catch (SQLException e) {
-            System.err.println("❌ Error retrieving feedback: " + e.getMessage());
+            System.err.println("Error retrieving feedback: " + e.getMessage());
         }
         return null;
     }
@@ -96,7 +96,7 @@ public class FeedbackDAO {
             return rowsDeleted > 0;
 
         } catch (SQLException e) {
-            System.err.println("❌ Error deleting feedback: " + e.getMessage());
+            System.err.println("Error deleting feedback: " + e.getMessage());
             return false;
         }
     }
