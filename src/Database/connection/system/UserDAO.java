@@ -38,7 +38,7 @@ public class UserDAO {
          PreparedStatement stmt = conn.prepareStatement(query)) {
         
         if (conn == null || conn.isClosed()) {
-            System.out.println("❌ Connection is closed before execution.");
+            System.out.println("Connection is closed before execution.");
             return false;
         }
         
